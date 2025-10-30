@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import logo from "../assets/Images/logo/Logo1.png"
 import Card from "../components/ui/Card"
+import Loading from "../components/ui/Loader"
 
 const PerformanceReport = ({ setCurrentPage, state, district, year }) => {
 
@@ -106,7 +107,7 @@ const PerformanceReport = ({ setCurrentPage, state, district, year }) => {
 
                         </div>
                     ) : (
-                        <p>No data found</p>
+                        <Loading />
                     )}
                 </div>
             </div>
